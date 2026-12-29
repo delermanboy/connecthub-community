@@ -1,4 +1,4 @@
-[![ConnectHub · 发布动态 · 点赞与评论 · 社区界面原型](showcase/cover.svg)](https://delermanboy.github.io/connecthub-community/)
+[![ConnectHub · 发布动态 · 点赞与评论 · 社区界面原型](showcase/cover.jpg)](https://delermanboy.github.io/connecthub-community/)
 
 # ConnectHub
 
@@ -6,9 +6,13 @@
 
 **[↗ 在线体验](https://delermanboy.github.io/connecthub-community/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
 
-## 从这里开始
+## 一次完整的界面体验
 
-点「浏览动态」进入内容流，可以体验发布、点赞与评论。页面里的用户、动态和统计数字都是演示数据，项目未连接真实社区后台。
+1. 从首页进入动态流，浏览帖子和侧栏话题。
+2. 用快速发布框写一条短动态，观察列表变化。
+3. 给帖子点赞或添加评论，查看互动状态。
+
+这是前端原型，适合体验页面交互。请勿在演示中填写私人信息。
 
 ## 界面预览
 
