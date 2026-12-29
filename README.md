@@ -1,10 +1,22 @@
-[![ConnectHub · 发布动态 · 点赞与评论 · 社区界面原型](showcase/cover.jpg)](https://delermanboy.github.io/connecthub-community/)
+<a href="https://delermanboy.github.io/connecthub-community/"><img width="100%" src="reel/cover.jpg" alt="ConnectHub"></a>
 
-# ConnectHub
+<p align="center"><a href="https://delermanboy.github.io/connecthub-community/"><img width="32.8%" src="reel/open.svg" alt="前往社区"></a><a href="https://delermanboy.github.io/connecthub-community/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="动态回应"></a><a href="https://delermanboy.github.io/connecthub-community/reel/#film"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
 
 一个可交互的社区前端原型，展示从浏览动态到参与讨论的过程。
 
-**[↗ 在线体验](https://delermanboy.github.io/connecthub-community/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
+## 把心情贴在动态上
+
+试着给一条动态加个回应，或者写一句自己的话。 [打开交互演示 ↗](https://delermanboy.github.io/connecthub-community/reel/#demo)
+
+<a href="https://delermanboy.github.io/connecthub-community/reel/#demo"><img width="100%" src="reel/interaction.gif" alt="把心情贴在动态上"></a>
+
+<sub>本地互动示例，不会向外发送内容。</sub>
+
+## 一条动态的诞生
+
+从动态流发布一条短消息，看看它如何出现在列表里。所有操作都在本地完成。 [观看 13 秒实录 ↗](https://delermanboy.github.io/connecthub-community/reel/#film)
+
+<a href="https://delermanboy.github.io/connecthub-community/reel/#film"><img width="100%" src="reel/live.gif" alt="进入社区动态 · 在发布框写下想法 · 把新动态加入本地列表"></a>
 
 ## 一次完整的界面体验
 
@@ -14,11 +26,14 @@
 
 这是前端原型，适合体验页面交互。请勿在演示中填写私人信息。
 
-## 界面预览
+<details>
+<summary>展开原始界面截图</summary>
 
 | 动态与话题 | 社区首页 |
 | :---: | :---: |
 | [![动态与话题](showcase/detail.jpg)](showcase/detail.jpg) | [![社区首页](showcase/home.jpg)](showcase/home.jpg) |
+
+</details>
 
 ## 本地运行
 
