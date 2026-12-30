@@ -1,6 +1,6 @@
 <a href="https://delermanboy.github.io/connecthub-community/"><img width="100%" src="reel/cover.jpg" alt="ConnectHub"></a>
 
-<p align="center"><a href="https://delermanboy.github.io/connecthub-community/"><img width="32.8%" src="reel/open.svg" alt="前往社区"></a><a href="https://delermanboy.github.io/connecthub-community/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="动态回应"></a><a href="https://delermanboy.github.io/connecthub-community/reel/#film"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
+<p align="center"><a href="https://delermanboy.github.io/connecthub-community/"><img width="32.8%" src="reel/open.svg" alt="前往社区"></a><a href="https://delermanboy.github.io/connecthub-community/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="动态回应"></a><a href="https://delermanboy.github.io/delermanboy/watch/connecthub-community/"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
 
 一个可交互的社区前端原型，展示从浏览动态到参与讨论的过程。
 
@@ -46,3 +46,7 @@ python -m http.server 8000
 打开 [本地页面](http://localhost:8000/index.html)。入口文件为 [`index.html`](index.html)。
 
 线上演示使用 [main 分支](https://github.com/delermanboy/connecthub-community/tree/main)。默认分支保留原始版本。
+
+---
+
+<sub>[作品放映室](https://delermanboy.github.io/delermanboy/)　 /　 [全部 14 部短片](https://delermanboy.github.io/delermanboy/#works)　 ·　 接着看　[生信实验室 ↗](https://delermanboy.github.io/delermanboy/watch/bioinfo-learning-site/)</sub>
